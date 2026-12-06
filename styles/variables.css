@@ -2,3 +2,56 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  /* Тёмная тема (основная) */
+  --bg-color: #000028;
+  --bg-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --decor-text-color: #000028;
+  --title-color: #db00ff;
+  --footer-shadow-color: #ff0070;
+  --corner-color: #ff0070;
+  --button-color: #ff0070;
+  --button-hover-border-color: rgba(255, 0, 112, 0.4);
+  --rec-display: block;
+
+  --font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-size: 1rem;
+  --line-height: 1.45;
+  --letter-spacing: 0.075em;
+
+  --page-padding: 10px;
+  --column-gap: 20px;
+  --gallery-gap: 10px;
+  --section-gap: 52px;
+  --main-padding: 40px;
+  --header-min-height: 668px;
+  --header-bottom-gap: 66px;
+  --corner-inset: 10px;
+  --corner-size: 24px;
+  --title-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --footer-title-size: 6.875rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-padding: 20px;
+    --gallery-gap: 20px;
+    --section-gap: 80px;
+    --main-padding: 60px;
+    --header-min-height: 1024px;
+    --header-bottom-gap: 183px;
+    --corner-inset: 20px;
+    --title-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --footer-title-size: var(--title-size);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-min-height: 768px;
+    --header-bottom-gap: 135px;
+  }
+}
